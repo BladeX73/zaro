@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bladex73.github.io/zaro/sitemap.xml
